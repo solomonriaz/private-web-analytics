@@ -1,5 +1,7 @@
 # Private web analytics: local, shuffled and central differential privacy
 
+[![tests](https://github.com/solomonriaz/private-web-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/private-web-analytics/actions/workflows/tests.yml)
+
 Cookie-free analytics still needs to count page views without learning who viewed what. This repo puts three trust models side by side at the **same central guarantee**, (ε = 1, δ = 10⁻⁸), and measures what each costs in accuracy:
 
 - **Local DP**: every browser randomises its own report, and nobody is trusted.
