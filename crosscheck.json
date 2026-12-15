@@ -1,0 +1,41 @@
+{
+ "oracles": [
+  {
+   "oracle": "GRR",
+   "eps": 1.0,
+   "pure_ldp_mean_abs_bias": 19.151381886937894,
+   "this_repo_mean_abs_bias": 19.955267217715623,
+   "pure_ldp_var_over_theory": 0.9924171298478552,
+   "this_repo_var_over_theory": 0.9826796368149078
+  },
+  {
+   "oracle": "OUE",
+   "eps": 1.0,
+   "pure_ldp_mean_abs_bias": 7.635382234941339,
+   "this_repo_mean_abs_bias": 7.852392856912136,
+   "pure_ldp_var_over_theory": 0.9943615793437091,
+   "this_repo_var_over_theory": 0.9985853487945026
+  },
+  {
+   "oracle": "GRR",
+   "eps": 4.0,
+   "pure_ldp_mean_abs_bias": 0.9991093937298605,
+   "this_repo_mean_abs_bias": 0.8966684290614302,
+   "pure_ldp_var_over_theory": 1.0211528549459181,
+   "this_repo_var_over_theory": 0.9777939054329939
+  },
+  {
+   "oracle": "OUE",
+   "eps": 4.0,
+   "pure_ldp_mean_abs_bias": 1.3159844671550796,
+   "this_repo_mean_abs_bias": 1.1329843055920368,
+   "pure_ldp_var_over_theory": 0.9945953910552345,
+   "this_repo_var_over_theory": 0.9814522621540397
+  }
+ ],
+ "gaussian": {
+  "sigma": 7.21292585961548,
+  "target_delta": 1e-08,
+  "dp_accounting_delta": 9.999999999996782e-09
+ }
+}
